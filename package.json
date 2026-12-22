@@ -1,0 +1,10 @@
+{
+  "name": "squatopia-specs",
+  "private": true,
+  "type": "module",
+  "description": "Squatopia AR: punch golems and squat to dodge, a Lens for Snap Specs",
+  "scripts": {
+    "test": "node --test test/*.test.ts"
+  },
+  "license": "MIT"
+}
