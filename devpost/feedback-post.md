@@ -6,7 +6,7 @@ Squatopia AR: home workouts get skipped because they're boring, so golems come o
 
 **The idea:** Turn the workout into a fight. Golems walk out of your room at you. You jab to throw fireballs and squat to duck their swings. You stop counting reps because you're busy surviving, and the result card shows how many squats and punches you did anyway.
 
-**Where it comes from:** The clip is Squatopia MR, my mixed reality version on Quest, filmed third-person with LIV. It works on Quest, but a headset shuts you in. On Specs it could be a quick fight in any room, with nothing in your hands.
+**Where it comes from:** The clip is Squatopia MR, my mixed reality version on Quest, filmed third-person with LIV. It works, but you have to strap on a headset first. On Specs it could be a quick fight in any room, in glasses you already have on.
 
 **What I'd love feedback on, before I build:**
 1. Would you actually do this as a workout, or only play it once for fun? What would bring you back tomorrow?
